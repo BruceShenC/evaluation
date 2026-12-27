@@ -18,3 +18,20 @@
 - [测试预言综述](https://ieeexplore.ieee.org/document/6963470)与 [Checked Coverage](https://onlinelibrary.wiley.com/doi/10.1002/stvr.1497)帮助区分操作到达、观察状态与判断错误。
 - [测试集缩减的成本与效果](https://onlinelibrary.wiley.com/doi/10.1002/stvr.256)讨论减少测试投入可能牺牲的检错能力。
 - [Defects4REST](https://mmotwani.com/publications/publication_sources/Mehta26icse.pdf)、[WebTestPilot](https://arxiv.org/abs/2602.11724) 和 [Google 增量变异测试](https://research.google/pubs/practical-mutation-testing-at-scale-a-view-from-google/)分别提供真实样本、定向注入、变异分析的研究案例。
+
+## 论文的结论如何迁移
+
+阅读每项研究时先记录问题、最小单元、数据选择、标准答案、判据和指标，再看对照条件、结果、局限与可迁移性。论文结果与本项目建议分开记录。新预印本用于形成假设，不作生产准入阈值。
+
+| 研究 | 证据与研究结果 | AgentQA 应避免的推断 |
+|---|---|---|
+| [WebTestBench](https://arxiv.org/pdf/2603.25226) | 论文所测模型在该基准缺陷判断 F1 低于 30%，并暴露规划遗漏和长链操作问题 | 不能把该分数当作任意 Web 产品的能力上限 |
+| [SWE-sweep-GUI](https://arxiv.org/abs/2612.23840) | 预印本报告 110 个桌面应用、2,312 个历史问题，自主发现最好结果 13.06%。诊断实验提供功能区域和具体触发场景时分别约 25% 与 92% | 诊断条件、样本与完整任务不同，不能直接相减为规划贡献 |
+| [Meta TestGen-LLM](https://arxiv.org/abs/2402.09171) | 筛选能给现有单元测试带来可测改进的生成内容 | 能构建、通过和新增覆盖均不能独自证明业务检错 |
+| [Defects4REST 论文表 8](https://mmotwani.com/publications/publication_sources/Mehta26icse.pdf)及[复现实验](https://github.com/ANSWER-OSU/Defects4REST-ReplicationPackage) | Schemathesis、RESTler、EvoMaster、AutoRestTest 在选取的 30 个缺陷上合计检出 3 个 | 不能把 3/30 当成全部历史库或 AgentQA 表现 |
+| [WebTestPilot §5](https://arxiv.org/pdf/2602.11724) | 在步骤层面观察检查条件何时拒绝错误、何时拒绝正常行为 | 不等于面对整份需求自主发现未知错误 |
+| [Google 变异测试回顾](https://testing.googleblog.com/2021/04/mutation-testing.html)及 [Meta ACH](https://engineering.fb.com/2025/02/05/security/revolutionizing-software-testing-llm-powered-bug-catchers-meta-ach/) | 工程团队关注变异是否值得增加测试以及如何围绕指定风险改进 | 不能直接作为不同模型的端到端排行榜 |
+
+变异研究中相互制约的证据与原始论文详见[缺陷来源专题](agentqa-1.1.1-fault-sources.md)。从业务判断到独立评分的理论见[测试有效性](agentqa-1.1-effectiveness.md)。
+
+[返回阶段性结论与研究地图](../README.md)
