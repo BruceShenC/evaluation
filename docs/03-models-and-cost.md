@@ -26,9 +26,19 @@
 
 <a id="fig-19"></a>
 
-![模型选型｜从交付差异到调度策略。分阶段诊断可以提出假设，模型组合仍需在独立任务上重新验证。](../figures/png/19-models.png)
+```mermaid
+flowchart LR
+    n0x0["全流程替换"]:::head --> n0x1["相同任务、工具和预算"]:::mint --> n0x2["比较质量、成本和稳定性"]:::mint
+    n1x0["阶段对照"]:::head --> n1x1["固定场景、环境或观察轨迹"]:::cool --> n1x2["区分设计、执行和判断差距"]:::cool
+    n2x0["混合策略"]:::head --> n2x1["分配模型并记录升级成本"]:::mint --> n2x2["按准入条件筛选，再比较费用"]:::mint
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 19　模型选型｜从交付差异到调度策略* · [放大查看](../figures/png/19-models.png) · [矢量原图](../figures/19-models.svg)
+分阶段诊断可以提出假设，模型组合仍需在独立任务上重新验证。
+
+*图 19　模型选型｜从交付差异到调度策略* · [高清 PNG](../figures/png/19-models.png) · [SVG 原图](../figures/19-models.svg)
 
 阶段输入可固定时研究局部能力，允许下游重新运行时研究它对全程的传导。阶段间存在相互影响，不能把 E1 到 E4 的分差直接相加当成因果贡献。仅选差异最大的任务做回看，只适合诊断。
 

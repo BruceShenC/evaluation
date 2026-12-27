@@ -8,9 +8,20 @@
 
 <a id="fig-29"></a>
 
-![测试充分性｜覆盖对象由任务目标决定。覆盖分母需在比较前确定。人工用例、历史日志和代码都不是完整规格。](../figures/png/29-criteria.png)
+```mermaid
+flowchart TD
+    root["测试充分性"]:::head
+    root --> n0["规格与结构<br/>验收要求<br/>分支与路径<br/>变更影响范围"]:::mint
+    root --> n1["业务模型<br/>角色与数据<br/>状态转换<br/>跨流程一致性"]:::cool
+    root --> n2["风险与故障<br/>历史缺陷家族<br/>低频高损失事件<br/>异常补偿路径"]:::mint
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 29　测试充分性｜覆盖对象由任务目标决定* · [放大查看](../figures/png/29-criteria.png) · [矢量原图](../figures/29-criteria.svg)
+覆盖分母需在比较前确定。人工用例、历史日志和代码都不是完整规格。
+
+*图 29　测试充分性｜覆盖对象由任务目标决定* · [高清 PNG](../figures/png/29-criteria.png) · [SVG 原图](../figures/29-criteria.svg)
 
 | 范围依据 | 应核对什么 | 可能遗漏 |
 |---|---|---|
@@ -36,17 +47,33 @@
 
 <a id="fig-15"></a>
 
-![测试充分性｜同一批业务要求的验证深度。示例按唯一测试点统计。检查行为有效与否，要另看判据是否能辨别目标错误。](../figures/png/15-coverage.png)
+```mermaid
+flowchart LR
+    n0["应测范围<br/>100 项要求"]:::head --> n1["设计覆盖<br/>80 项有用例"]:::cool --> n2["执行覆盖<br/>65 项已到达"]:::mint --> n3["有效验证<br/>50 项有有效判断"]:::cool
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 15　测试充分性｜同一批业务要求的验证深度* · [放大查看](../figures/png/15-coverage.png) · [矢量原图](../figures/15-coverage.svg)
+示例按唯一测试点统计。检查行为有效与否，要另看判据是否能辨别目标错误。
+
+*图 15　测试充分性｜同一批业务要求的验证深度* · [高清 PNG](../figures/png/15-coverage.png) · [SVG 原图](../figures/15-coverage.svg)
 
 **按目标缺陷**，下面每一行都追踪同一批预先确认可检的缺陷。目标命中只算一次。
 
 <a id="fig-16"></a>
 
-![缺陷发现漏斗｜从 100 个已知目标到 45 个有据报告。示意数据，单位为同一批目标缺陷。每阶段只解释该阶段新增的损失。](../figures/png/16-loss.png)
+```mermaid
+flowchart TD
+    n0["适用目标 · 100<br/>事先确认可检"]:::head --> n1["已设计场景 · 80<br/>遗漏 20 个"]:::cool --> n2["实际到达 · 70<br/>未到达 10 个"]:::mint --> n3["取得判断证据 · 60<br/>未取得证据 10 个"]:::cool --> n4["正确识别 · 48<br/>判断损失 12 个"]:::mint --> n5["有据报告 · 45<br/>交付损失 3 个"]:::cool
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 16　缺陷发现漏斗｜从 100 个已知目标到 45 个有据报告* · [放大查看](../figures/png/16-loss.png) · [矢量原图](../figures/16-loss.svg)
+示意数据，单位为同一批目标缺陷。每阶段只解释该阶段新增的损失。
+
+*图 16　缺陷发现漏斗｜从 100 个已知目标到 45 个有据报告* · [高清 PNG](../figures/png/16-loss.png) · [SVG 原图](../figures/16-loss.svg)
 
 | 阶段 | 数量 | 占总目标 | 上一步到本步 | 主要诊断方向 |
 |---|---:|---:|---:|---|
@@ -81,9 +108,21 @@ A 测得更广，B 报告更多真实问题。B 可能只触及容易判断的�
 
 <a id="fig-17"></a>
 
-![覆盖与检出｜同看范围和效果。上排高覆盖，下排低覆盖。左列低检出，右列高检出。先检查任务分母，再解释表现。](../figures/png/17-quadrants.png)
+```mermaid
+flowchart TD
+    root["覆盖与检出"]:::head
+    root --> n0["高覆盖 · 低检出<br/>回查触发条件、证据与断言强度"]:::mint
+    root --> n1["高覆盖 · 高检出<br/>继续检查误报、严重遗漏与成本"]:::cool
+    root --> n2["低覆盖 · 低检出<br/>区分规划遗漏与环境阻断"]:::mint
+    root --> n3["低覆盖 · 高检出<br/>核实是否命中关键风险，披露未测区域"]:::cool
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 17　覆盖与检出｜同看范围和效果* · [放大查看](../figures/png/17-quadrants.png) · [矢量原图](../figures/17-quadrants.svg)
+上排高覆盖，下排低覆盖。左列低检出，右列高检出。先检查任务分母，再解释表现。
+
+*图 17　覆盖与检出｜同看范围和效果* · [高清 PNG](../figures/png/17-quadrants.png) · [SVG 原图](../figures/17-quadrants.svg)
 
 | 范围与效果 | 检出低 | 检出高 |
 |---|---|---|
@@ -122,9 +161,21 @@ A 测得更广，B 报告更多真实问题。B 可能只触及容易判断的�
 
 <a id="fig-18"></a>
 
-![统一指标体系｜按分析用途组织交叉视角。有效性、充分性与成本共享观测数据。每个事实只计一次。](../figures/png/18-metrics.png)
+```mermaid
+flowchart TD
+    root["统一指标体系"]:::head
+    root --> n0["结果指标<br/>已知缺陷召回<br/>报告精确率<br/>有效覆盖与总费用"]:::mint
+    root --> n1["过程指标<br/>用例设计覆盖<br/>阶段执行到达<br/>工具和模型用量"]:::cool
+    root --> n2["诊断指标<br/>有证据后的识别率<br/>阻断与交付损失<br/>重试与人工依赖"]:::mint
+    root --> n3["效率指标<br/>单位检出成本<br/>单位有效验证成本<br/>升级的边际收益"]:::cool
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 18　统一指标体系｜按分析用途组织交叉视角* · [放大查看](../figures/png/18-metrics.png) · [矢量原图](../figures/18-metrics.svg)
+有效性、充分性与成本共享观测数据。每个事实只计一次。
+
+*图 18　统一指标体系｜按分析用途组织交叉视角* · [高清 PNG](../figures/png/18-metrics.png) · [SVG 原图](../figures/18-metrics.svg)
 
 先读结果，再沿同一目标回查过程。只有在相同输入或受控替换实验上，才进一步讨论模型、工具或阶段的影响。
 

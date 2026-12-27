@@ -4,9 +4,21 @@
 
 <a id="fig-01"></a>
 
-![研究总览｜从测试任务到选型决策。评价对象是完整业务测试任务。专项实验解释差异，独立历史任务验证结论。](figures/png/01-overview.png)
+```mermaid
+flowchart TD
+    root["研究总览"]:::head
+    root --> n0["评测目标<br/>度量能力与定位瓶颈<br/>选择模型与控制成本<br/>明确业务使用条件"]:::mint
+    root --> n1["评价视角<br/>有效性 · 充分性<br/>成本与时间<br/>可靠性与准入约束"]:::cool
+    root --> n2["实验方法<br/>历史缺陷盲测<br/>业务风险定向注入<br/>固定测试变异分析"]:::mint
+    root --> n3["可信度<br/>独立判断与盲审<br/>重复执行与配对<br/>跨业务留出验证"]:::cool
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 01　研究总览｜从测试任务到选型决策* · [放大查看](figures/png/01-overview.png) · [矢量原图](figures/01-overview.svg)
+评价对象是完整业务测试任务。专项实验解释差异，独立历史任务验证结论。
+
+*图 01　研究总览｜从测试任务到选型决策* · [高清 PNG](figures/png/01-overview.png) · [SVG 原图](figures/01-overview.svg)
 
 **[查看全部 30 张结构图与正文索引](docs/atlas.md)** · [查看研究内容核对表](docs/research-audit.md)
 
@@ -47,9 +59,20 @@ AgentQA 接收产品需求或代码变更 PR，完成测试分析、用例设计
 
 <a id="fig-02"></a>
 
-![方案 C｜三类问题分别评价。核心视角可以交叉。安全与授权约束单独判定，不能通过其他得分抵消。](figures/png/02-framework.png)
+```mermaid
+flowchart TD
+    root["方案 C"]:::head
+    root --> n0["核心评价视角<br/>有效性 · 能否发现真问题<br/>充分性 · 验证了哪些要求<br/>成本 · 付出了多少资源"]:::mint
+    root --> n1["横向评价视角<br/>一致性 · 重复执行<br/>鲁棒性 · 扰动与恢复<br/>泛化性 · 新业务和新版本"]:::cool
+    root --> n2["准入条件<br/>安全 · 数据和环境边界<br/>可控 · 授权与停止条件<br/>自主 · 允许的人工协助"]:::mint
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 02　方案 C｜三类问题分别评价* · [放大查看](figures/png/02-framework.png) · [矢量原图](figures/02-framework.svg)
+核心视角可以交叉。安全与授权约束单独判定，不能通过其他得分抵消。
+
+*图 02　方案 C｜三类问题分别评价* · [高清 PNG](figures/png/02-framework.png) · [SVG 原图](figures/02-framework.svg)
 
 ### 为什么覆盖率和缺陷检出率要一起看
 
@@ -78,9 +101,19 @@ flowchart LR
 
 <a id="fig-12"></a>
 
-![三种方法｜所给线索决定评价对象。向 Agent 提供缺陷工单会将自主探索任务改变为已知问题复现。](figures/png/12-methods.png)
+```mermaid
+flowchart LR
+    n0x0["历史任务"]:::head --> n0x1["原始需求或变更"]:::mint --> n0x2["隐藏后续修复"]:::mint --> n0x3["自主发现能力"]:::mint
+    n1x0["专家注入"]:::head --> n1x1["提取错误模式"]:::cool --> n1x2["控制违规行为"]:::cool --> n1x3["专项检错能力"]:::cool
+    n2x0["变异测试"]:::head --> n2x1["冻结原有测试"]:::mint --> n2x2["施加系列变化"]:::mint --> n2x3["测试辨别能力"]:::mint
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 12　三种方法｜所给线索决定评价对象* · [放大查看](figures/png/12-methods.png) · [矢量原图](figures/12-methods.svg)
+向 Agent 提供缺陷工单会将自主探索任务改变为已知问题复现。
+
+*图 12　三种方法｜所给线索决定评价对象* · [高清 PNG](figures/png/12-methods.png) · [SVG 原图](figures/12-methods.svg)
 
 样本来源和提供给 Agent 的线索分别控制。自主发现、给定风险探索、给定步骤复现和固定测试回放应分别解释。正常对照用于识别误报。评测方还需用独立业务依据核验事实，区分实际验证通过、未测、受阻和证据不足。
 
@@ -90,9 +123,19 @@ flowchart LR
 
 <a id="fig-14"></a>
 
-![评测方法也需要验证｜检验合成样本的代表性。按根因与任务家族隔离，防止同一错误同时成为命题依据和验收答案。](figures/png/14-validation.png)
+```mermaid
+flowchart LR
+    n0x0["开发家族"]:::head --> n0x1["提取历史错误模式"]:::mint --> n0x2["定向注入与变异测评"]:::mint
+    n1x0["独立留出家族"]:::head --> n1x1["恢复历史任务，不提供答案"]:::cool --> n1x2["核对真实检出与严重漏检"]:::cool
+    n2x0["对比两组表现"]:::head --> n2x1["模型顺序、独有命中、版本收益"]:::mint --> n2x2["判断适用范围与失效条件"]:::mint
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 14　评测方法也需要验证｜检验合成样本的代表性* · [放大查看](figures/png/14-validation.png) · [矢量原图](figures/14-validation.svg)
+按根因与任务家族隔离，防止同一错误同时成为命题依据和验收答案。
+
+*图 14　评测方法也需要验证｜检验合成样本的代表性* · [高清 PNG](figures/png/14-validation.png) · [SVG 原图](figures/14-validation.svg)
 
 ## 五、下一步研究
 

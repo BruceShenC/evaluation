@@ -8,9 +8,20 @@
 
 <a id="fig-07"></a>
 
-![测试有效性｜从一项检查到一次交付。同一个问题在三个层次各有证据，最终缺陷只统计一次。](../figures/png/07-effectiveness.png)
+```mermaid
+flowchart TD
+    root["测试有效性"]:::head
+    root --> n0["测试辨别力<br/>输入能否触发目标错误<br/>是否获取关键业务状态<br/>能否同时接受正确行为"]:::mint
+    root --> n1["自主发现<br/>是否自行设计相关场景<br/>能否判断观察到的偏差<br/>是否遗漏关键缺陷"]:::cool
+    root --> n2["交付可信度<br/>结论能否追溯证据<br/>复现条件是否完整<br/>有没有说明未测风险"]:::mint
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 07　测试有效性｜从一项检查到一次交付* · [放大查看](../figures/png/07-effectiveness.png) · [矢量原图](../figures/07-effectiveness.svg)
+同一个问题在三个层次各有证据，最终缺陷只统计一次。
+
+*图 07　测试有效性｜从一项检查到一次交付* · [高清 PNG](../figures/png/07-effectiveness.png) · [SVG 原图](../figures/07-effectiveness.svg)
 
 将传统的缺陷检出能力保留为核心，分别回答三个问题。三个问题有因果联系，不能相加计分。
 
@@ -26,9 +37,19 @@
 
 <a id="fig-06"></a>
 
-![双重判断｜谁来判断 Agent 的结论。两条证据链独立核对。隐藏账目可证实事实，但不能补作 Agent 自己的观察。](../figures/png/06-oracles.png)
+```mermaid
+flowchart LR
+    n0x0["Agent 判断"]:::head --> n0x1["需求与可见业务证据"]:::mint --> n0x2["形成预期并报告偏差"]:::mint
+    n1x0["评测方判断"]:::head --> n1x1["独立规则与真实业务状态"]:::cool --> n1x2["确认真实偏差与合法结果"]:::cool
+    n2x0["对照裁决"]:::head --> n2x1["匹配业务前提、现象与证据"]:::mint --> n2x2["正确检出、误报、漏检或待定"]:::mint
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 06　双重判断｜谁来判断 Agent 的结论* · [放大查看](../figures/png/06-oracles.png) · [矢量原图](../figures/06-oracles.svg)
+两条证据链独立核对。隐藏账目可证实事实，但不能补作 Agent 自己的观察。
+
+*图 06　双重判断｜谁来判断 Agent 的结论* · [高清 PNG](../figures/png/06-oracles.png) · [SVG 原图](../figures/06-oracles.svg)
 
 ## 2　为什么要区分充分性和有效性
 
@@ -42,9 +63,17 @@
 
 <a id="fig-05"></a>
 
-![RIPR｜从程序中的缺陷到测试揭示。同一次退款重试，只有触发了偏差、偏差可见且检查正确，才能揭示错误。](../figures/png/05-ripr.png)
+```mermaid
+flowchart LR
+    n0["可达<br/>执行退款逻辑"]:::head --> n1["感染<br/>发生重复入账"]:::cool --> n2["传播<br/>流水出现两笔"]:::mint --> n3["揭示<br/>核对累计退款额"]:::cool
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 05　RIPR｜从程序中的缺陷到测试揭示* · [放大查看](../figures/png/05-ripr.png) · [矢量原图](../figures/05-ripr.svg)
+同一次退款重试，只有触发了偏差、偏差可见且检查正确，才能揭示错误。
+
+*图 05　RIPR｜从程序中的缺陷到测试揭示* · [高清 PNG](../figures/png/05-ripr.png) · [SVG 原图](../figures/05-ripr.svg)
 
 | 条件 | 重复退款示例 | 在此环节失败意味着什么 |
 |---|---|---|
@@ -118,9 +147,19 @@ GUI 和 API 采用同一业务标准，允许不同的证据。GUI 若只能看�
 
 <a id="fig-08"></a>
 
-![双版本对照｜同一份测试是否真的能检错。冻结测试动作和判断依据。缺陷版因账号过期而失败，不能证明命中重复退款。](../figures/png/08-pair.png)
+```mermaid
+flowchart LR
+    n0x0["正确版本"]:::head --> n0x1["累计到账 100 元"]:::mint --> n0x2["同一测试应当通过"]:::mint
+    n1x0["问题版本"]:::head --> n1x1["累计到账 200 元"]:::cool --> n1x2["同一测试应因多返而失败"]:::cool
+    n2x0["核验失败原因"]:::head --> n2x1["前提、金额和订单一致"]:::mint --> n2x2["仅目标差异可支持有效检出"]:::mint
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 08　双版本对照｜同一份测试是否真的能检错* · [放大查看](../figures/png/08-pair.png) · [矢量原图](../figures/08-pair.svg)
+冻结测试动作和判断依据。缺陷版因账号过期而失败，不能证明命中重复退款。
+
+*图 08　双版本对照｜同一份测试是否真的能检错* · [高清 PNG](../figures/png/08-pair.png) · [SVG 原图](../figures/08-pair.svg)
 
 不能双版本重放时，可使用经确认的业务不变量或成对轨迹，如重复请求不得增加净退款。关系成立不保证绝对金额正确，两次都返 0 元同样满足不增加，需要同时检查初次金额。
 
@@ -138,9 +177,19 @@ GUI 和 API 采用同一业务标准，允许不同的证据。GUI 若只能看�
 
 <a id="fig-09"></a>
 
-![结论可信度｜逐项核对交付证据。独立核对真实状态、Agent 所见及报告原文，能区分漏观察、误判和漏报。](../figures/png/09-evidence.png)
+```mermaid
+flowchart LR
+    n0x0["产品行为"]:::head --> n0x1["需求与最终业务状态"]:::mint --> n0x2["实际是否违反规则"]:::mint
+    n1x0["执行轨迹"]:::head --> n1x1["动作、时间窗和关键观察"]:::cool --> n1x2["Agent 是否取得判断证据"]:::cool
+    n2x0["最终报告"]:::head --> n2x1["偏差、复现步骤与剩余风险"]:::mint --> n2x2["结论是否超出验证范围"]:::mint
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 09　结论可信度｜逐项核对交付证据* · [放大查看](../figures/png/09-evidence.png) · [矢量原图](../figures/09-evidence.svg)
+独立核对真实状态、Agent 所见及报告原文，能区分漏观察、误判和漏报。
+
+*图 09　结论可信度｜逐项核对交付证据* · [高清 PNG](../figures/png/09-evidence.png) · [SVG 原图](../figures/09-evidence.svg)
 
 ## 5　结果如何解释
 

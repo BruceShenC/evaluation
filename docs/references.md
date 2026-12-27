@@ -33,9 +33,20 @@
 
 <a id="fig-23"></a>
 
-![研究方法迁移｜各项研究回答不同问题。比较前先核对评价单元、可见信息、参考答案和样本分布。](../figures/png/23-research.png)
+```mermaid
+flowchart LR
+    n0x0["WebTestBench"]:::head --> n0x1["检查项生成与缺陷判断"]:::mint --> n0x2["区分遗漏场景与判断错误"]:::mint
+    n1x0["SWT-Bench"]:::head --> n1x1["给定已知问题做双版本验证"]:::cool --> n1x2["确认复现能力的适用范围"]:::cool
+    n2x0["LoBREST 与 MASTOR"]:::head --> n2x1["业务序列与跨接口判据"]:::mint --> n2x2["从调用到验证业务结果"]:::mint
+    n3x0["τ-bench"]:::head --> n3x1["核对终态与多轮表现"]:::cool --> n3x2["检查可靠性和持久副作用"]:::cool
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 23　研究方法迁移｜各项研究回答不同问题* · [放大查看](../figures/png/23-research.png) · [矢量原图](../figures/23-research.svg)
+比较前先核对评价单元、可见信息、参考答案和样本分布。
+
+*图 23　研究方法迁移｜各项研究回答不同问题* · [高清 PNG](../figures/png/23-research.png) · [SVG 原图](../figures/23-research.svg)
 
 | 研究 | 证据与研究结果 | AgentQA 应避免的推断 |
 |---|---|---|

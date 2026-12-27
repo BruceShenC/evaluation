@@ -44,9 +44,20 @@
 
 <a id="fig-20"></a>
 
-![四类数据｜各自能证明什么。以任务关联版本与输入，以每次运行关联观察、报告、调用和账单。](../figures/png/20-data.png)
+```mermaid
+flowchart LR
+    n0x0["任务快照"]:::head --> n0x1["需求、PR、版本、渠道"]:::mint --> n0x2["可比的任务与约束"]:::mint
+    n1x0["隐藏答案"]:::head --> n1x1["规则、对照、严重度"]:::cool --> n1x2["已确认的行为与目标缺陷"]:::cool
+    n2x0["运行轨迹"]:::head --> n2x1["动作、断言、证据、报告"]:::mint --> n2x2["缺陷发现过程与损失位置"]:::mint
+    n3x0["成本明细"]:::head --> n3x1["用量、重试、人工、耗时"]:::cool --> n3x2["核验实际资源投入"]:::cool
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 20　四类数据｜各自能证明什么* · [放大查看](../figures/png/20-data.png) · [矢量原图](../figures/20-data.svg)
+以任务关联版本与输入，以每次运行关联观察、报告、调用和账单。
+
+*图 20　四类数据｜各自能证明什么* · [高清 PNG](../figures/png/20-data.png) · [SVG 原图](../figures/20-data.svg)
 
 ## 3　防止泄题和错误归因
 
@@ -61,9 +72,17 @@
 
 <a id="fig-22"></a>
 
-![API 业务验证｜重复取消是否多返优惠券。示例要求在 30 秒内净返一张券。仅检查两次取消成功无法排除重复返券。](../figures/png/22-api.png)
+```mermaid
+flowchart LR
+    n0["领券<br/>记录基线"]:::head --> n1["下单<br/>使用优惠券"]:::cool --> n2["取消<br/>发起返还"]:::mint --> n3["再次取消<br/>验证幂等性"]:::cool --> n4["核对结果<br/>券包及流水"]:::mint
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 22　API 业务验证｜重复取消是否多返优惠券* · [放大查看](../figures/png/22-api.png) · [矢量原图](../figures/22-api.svg)
+示例要求在 30 秒内净返一张券。仅检查两次取消成功无法排除重复返券。
+
+*图 22　API 业务验证｜重复取消是否多返优惠券* · [高清 PNG](../figures/png/22-api.png) · [SVG 原图](../figures/22-api.svg)
 
 API 侧记录领券、下单、取消、重试、查询券明细及流水。GUI 侧从订单页取消并重试，刷新券包核对可用张数。若 GUI 没有合法重试入口，该缺陷只纳入 API 分母。独立判定器按订单号核对返券流水和余额增量。只检查“取消成功”算操作完成，不算验证返券规则。仅后台发现异常、Agent 未报告时记漏检。若报告两次描述同一多返问题，只计一个缺陷。
 

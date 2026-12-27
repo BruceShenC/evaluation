@@ -22,9 +22,17 @@
 
 <a id="fig-21"></a>
 
-![一次实验中的证据如何关联。同一任务多次运行，阶段可重试。每条报告追溯到实际观察，每笔费用追溯到调用。](../figures/png/21-trace.png)
+```mermaid
+flowchart LR
+    n0["实验<br/>模型策略"]:::head --> n1["任务<br/>输入与版本"]:::cool --> n2["运行<br/>独立重复"]:::mint --> n3["阶段<br/>尝试与会话"]:::cool --> n4["证据<br/>调用及观察"]:::mint
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 21　一次实验中的证据如何关联* · [放大查看](../figures/png/21-trace.png) · [矢量原图](../figures/21-trace.svg)
+同一任务多次运行，阶段可重试。每条报告追溯到实际观察，每笔费用追溯到调用。
+
+*图 21　一次实验中的证据如何关联* · [高清 PNG](../figures/png/21-trace.png) · [SVG 原图](../figures/21-trace.svg)
 
 | 一行代表 | 关联键 | 必采信息 |
 |---|---|---|

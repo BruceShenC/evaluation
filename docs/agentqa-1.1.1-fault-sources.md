@@ -8,9 +8,20 @@
 
 <a id="fig-10"></a>
 
-![样本分类｜来源、构造方式与评价方法。三类可以重叠。专家手工修改比较符，既可属于手工注入，也可用于变异分析。](../figures/png/10-faults.png)
+```mermaid
+flowchart TD
+    root["样本分类"]:::head
+    root --> n0["真实历史缺陷<br/>生产事故<br/>测试阶段真实缺陷<br/>版本回归"]:::mint
+    root --> n1["专家定向注入<br/>来自真实错误模式<br/>可控触发条件<br/>可对照的业务偏差"]:::cool
+    root --> n2["系统变异<br/>语法与逻辑算子<br/>业务语义转换<br/>模型定向生成"]:::mint
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 10　样本分类｜来源、构造方式与评价方法* · [放大查看](../figures/png/10-faults.png) · [矢量原图](../figures/10-faults.svg)
+三类可以重叠。专家手工修改比较符，既可属于手工注入，也可用于变异分析。
+
+*图 10　样本分类｜来源、构造方式与评价方法* · [高清 PNG](../figures/png/10-faults.png) · [SVG 原图](../figures/10-faults.svg)
 
 “真实历史缺陷”描述来源，“人工注入”描述构造方式，“变异测试”描述系统改变被测对象并比较结果的方法。三者存在交集。专家依据规则逐个改写比较符，既是手工操作，也是变异分析。模型按业务风险生成变体，仍可属于变异测试。将真实修复逆向移植到新版本，保留其历史来源，另标为重建样本，不能与在原始版本上观察到的历史案例等同。
 
@@ -29,9 +40,17 @@
 
 <a id="fig-11"></a>
 
-![历史缺陷｜哪些问题最终进入评测集。每一步都会改变样本分布。可重复验证的集合不能代表全部未知缺陷。](../figures/png/11-history.png)
+```mermaid
+flowchart LR
+    n0["实际存在<br/>包含未知问题"]:::head --> n1["已被发现<br/>产生缺陷记录"]:::cool --> n2["已确认修复<br/>可定位版本"]:::mint --> n3["能够恢复<br/>前提与依赖可用"]:::cool --> n4["可验证<br/>证据可复核"]:::mint
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 11　历史缺陷｜哪些问题最终进入评测集* · [放大查看](../figures/png/11-history.png) · [矢量原图](../figures/11-history.svg)
+每一步都会改变样本分布。可重复验证的集合不能代表全部未知缺陷。
+
+*图 11　历史缺陷｜哪些问题最终进入评测集* · [高清 PNG](../figures/png/11-history.png) · [SVG 原图](../figures/11-history.svg)
 
 **公开研究与实践**
 
@@ -42,9 +61,19 @@
 
 <a id="fig-26"></a>
 
-![历史盲测｜把已知答案留给评测方。只向受评者展示当时可得的材料。给定复现步骤的结果另外报告。](../figures/png/26-history-test.png)
+```mermaid
+flowchart LR
+    n0x0["可见输入"]:::head --> n0x1["原需求或引入问题的 PR"]:::mint --> n0x2["Agent 自主执行并报告"]:::mint
+    n1x0["隐藏答案"]:::head --> n1x1["原始缺陷记录与修复对照"]:::cool --> n1x2["复核实际发生的偏差"]:::cool
+    n2x0["独立匹配"]:::head --> n2x1["按业务前提和观察事实比对"]:::mint --> n2x2["已知命中、新发现与未决项"]:::mint
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 26　历史盲测｜把已知答案留给评测方* · [放大查看](../figures/png/26-history-test.png) · [矢量原图](../figures/26-history-test.svg)
+只向受评者展示当时可得的材料。给定复现步骤的结果另外报告。
+
+*图 26　历史盲测｜把已知答案留给评测方* · [高清 PNG](../figures/png/26-history-test.png) · [SVG 原图](../figures/26-history-test.svg)
 
 **应用边界**　需求入口保留当时可用的需求与知识。PR 入口保留引入缺陷的真实变更和当时可见的上下文，不能直接使用后续修复 PR 代替。若无法恢复原始引入变更，只研究给定版本上的自主探索。仅有历史缺陷描述的材料可用于风险建模，尚不足以成为动态检出样本。若采用较稳定的数据集，偶发、并发和跨依赖错误可能被低估，需明示这一偏差。
 
@@ -54,9 +83,17 @@
 
 <a id="fig-27"></a>
 
-![专家注入｜把历史问题转化为受控反例。先确认正确版本的可接受行为，避免把实现细节或意外报错当成目标偏差。](../figures/png/27-injection.png)
+```mermaid
+flowchart LR
+    n0["真实缺陷<br/>分析原始案例"]:::head --> n1["错误模式<br/>抽取共性"]:::cool --> n2["专家设计<br/>控制触发条件"]:::mint --> n3["正反对照<br/>核验合规与违规"]:::cool --> n4["专项评价<br/>分析命中和误报"]:::mint
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 27　专家注入｜把历史问题转化为受控反例* · [放大查看](../figures/png/27-injection.png) · [矢量原图](../figures/27-injection.svg)
+先确认正确版本的可接受行为，避免把实现细节或意外报错当成目标偏差。
+
+*图 27　专家注入｜把历史问题转化为受控反例* · [高清 PNG](../figures/png/27-injection.png) · [SVG 原图](../figures/27-injection.svg)
 
 **公开实例**　[WebTestPilot 预印本 §5.1.4、§5.3.2](https://arxiv.org/pdf/2602.11724)在四个应用构造 100 个问题。从 2,043 条关闭的缺陷记录随机抽取 10% 进行分类，两位作者独立分析、第三人解决分歧。研究者手工实现界面元素缺失、数据不一致、操作无效、导航失败等偏差，并考察检查条件是否在错误步骤报错、在其他步骤误报。该实验评的是给定测试要求下的 Web 测试，不能当作开放式发现的直接证据。这是研究基准，不能据此声称企业普遍使用相同方法。
 
@@ -75,9 +112,18 @@
 
 <a id="fig-13"></a>
 
-![同一批变体｜两种实验不能合并计分。第一行改变产品行为，第二行允许 Agent 重新规划。下游结果的含义随之改变。](../figures/png/13-mutants.png)
+```mermaid
+flowchart LR
+    n0x0["固定测试回放"]:::head --> n0x1["先设计一次"]:::mint --> n0x2["逐个重放变体"]:::mint --> n0x3["测试杀死哪些变体"]:::mint
+    n1x0["自主检出任务"]:::head --> n1x1["每次独立分析"]:::cool --> n1x2["自主执行和判断"]:::cool --> n1x3["发现哪些合成错误"]:::cool
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 13　同一批变体｜两种实验不能合并计分* · [放大查看](../figures/png/13-mutants.png) · [矢量原图](../figures/13-mutants.svg)
+第一行改变产品行为，第二行允许 Agent 重新规划。下游结果的含义随之改变。
+
+*图 13　同一批变体｜两种实验不能合并计分* · [高清 PNG](../figures/png/13-mutants.png) · [SVG 原图](../figures/13-mutants.svg)
 
 **工业实践**
 
@@ -86,9 +132,17 @@
 
 <a id="fig-24"></a>
 
-![定向变异｜从风险到测试改进。借鉴 Meta ACH 的改进思路。评价自主发现时必须隐藏变异内容。](../figures/png/24-meta.png)
+```mermaid
+flowchart LR
+    n0["业务风险<br/>指定错误模式"]:::head --> n1["生成变体<br/>引入目标偏差"]:::cool --> n2["现有测试<br/>找出存活变体"]:::mint --> n3["补充测试<br/>验证能否辨别"]:::cool
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 24　定向变异｜从风险到测试改进* · [放大查看](../figures/png/24-meta.png) · [矢量原图](../figures/24-meta.svg)
+借鉴 Meta ACH 的改进思路。评价自主发现时必须隐藏变异内容。
+
+*图 24　定向变异｜从风险到测试改进* · [高清 PNG](../figures/png/24-meta.png) · [SVG 原图](../figures/24-meta.svg)
 
 **效度证据并不一致**
 
@@ -139,9 +193,19 @@ GUI 若无法观察账务，仅能给出展示异常结论。API 若只能获取
 
 <a id="fig-28"></a>
 
-![变异体如何判定｜先确认原有测试在基线上通过。只有行为可区别且属于任务范围的有效变异体，才能用于衡量业务检错能力。](../figures/png/28-mutation.png)
+```mermaid
+flowchart LR
+    n0x0["目标变化"]:::head --> n0x1["相同测试因目标差异失败"]:::mint --> n0x2["杀死该变异体"]:::mint
+    n1x0["遗漏的变化"]:::head --> n1x1["已知行为改变，测试仍通过"]:::cool --> n1x2["存活，回查路径和断言"]:::cool
+    n2x0["无可观察变化"]:::head --> n2x1["确认等价或尚不能定性"]:::mint --> n2x2["分别排除或列为未决"]:::mint
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 28　变异体如何判定｜先确认原有测试在基线上通过* · [放大查看](../figures/png/28-mutation.png) · [矢量原图](../figures/28-mutation.svg)
+只有行为可区别且属于任务范围的有效变异体，才能用于衡量业务检错能力。
+
+*图 28　变异体如何判定｜先确认原有测试在基线上通过* · [高清 PNG](../figures/png/28-mutation.png) · [SVG 原图](../figures/28-mutation.svg)
 
 ## 7　如何用于模型选型
 

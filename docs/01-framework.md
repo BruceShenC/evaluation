@@ -13,9 +13,19 @@
 
 <a id="fig-03"></a>
 
-![评价对象｜每一层支持一类决策。模型选型的结论只适用于对应的工作流、工具、任务和信息条件。](../figures/png/03-objects.png)
+```mermaid
+flowchart LR
+    n0x0["完整任务"]:::head --> n0x1["以需求或 PR 委托测试"]:::mint --> n0x2["用户能否依赖交付结果"]:::mint
+    n1x0["阶段能力"]:::head --> n1x1["固定输入，逐段检查损失"]:::cool --> n1x2["优先改进哪个环节"]:::cool
+    n2x0["模型与组合"]:::head --> n2x1["固定任务预算，替换模型"]:::mint --> n2x2["切换后质量与成本如何变化"]:::mint
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 03　评价对象｜每一层支持一类决策* · [放大查看](../figures/png/03-objects.png) · [矢量原图](../figures/03-objects.svg)
+模型选型的结论只适用于对应的工作流、工具、任务和信息条件。
+
+*图 03　评价对象｜每一层支持一类决策* · [高清 PNG](../figures/png/03-objects.png) · [SVG 原图](../figures/03-objects.svg)
 
 研发诊断可以用人为控制的反例快速定位问题。业务准入还要有独立留出任务、明确风险下限和重复表现。当前没有批准自动放行的阈值。
 
@@ -23,9 +33,17 @@
 
 <a id="fig-30"></a>
 
-![端到端任务｜从变更意图到质量结论。入口可以是需求或引入变更的 PR。GUI 和 API 均需观察有业务意义的结果。](../figures/png/30-pipeline.png)
+```mermaid
+flowchart LR
+    n0["任务入口<br/>需求或 PR"]:::head --> n1["测试设计<br/>分析与用例"]:::cool --> n2["环境准备<br/>部署与数据"]:::mint --> n3["业务执行<br/>GUI 或 API"]:::cool --> n4["结果交付<br/>检出与报告"]:::mint
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 30　端到端任务｜从变更意图到质量结论* · [放大查看](../figures/png/30-pipeline.png) · [矢量原图](../figures/30-pipeline.svg)
+入口可以是需求或引入变更的 PR。GUI 和 API 均需观察有业务意义的结果。
+
+*图 30　端到端任务｜从变更意图到质量结论* · [高清 PNG](../figures/png/30-pipeline.png) · [SVG 原图](../figures/30-pipeline.svg)
 
 <details>
 <summary>展开查看完整阶段与分支（Mermaid）</summary>
@@ -76,9 +94,19 @@ flowchart LR
 
 <a id="fig-04"></a>
 
-![方案演变｜为什么保留交叉视角。若将范围完全归到检出结果之下，正常版本上的未测风险会消失。](../figures/png/04-alternatives.png)
+```mermaid
+flowchart LR
+    n0x0["A · 三项评分"]:::head --> n0x1["有效性、充分性、成本"]:::mint --> n0x2["均值可能掩盖偶发失败"]:::mint
+    n1x0["B · 五项评分"]:::head --> n1x1["再加可靠性和自主性"]:::cool --> n1x2["与已有分布和人工成本重叠"]:::cool
+    n2x0["C · 分层评价"]:::head --> n2x1["核心视角、横向分析、约束"]:::mint --> n2x2["分别看效果、稳定性和准入"]:::mint
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 04　方案演变｜为什么保留交叉视角* · [放大查看](../figures/png/04-alternatives.png) · [矢量原图](../figures/04-alternatives.svg)
+若将范围完全归到检出结果之下，正常版本上的未测风险会消失。
+
+*图 04　方案演变｜为什么保留交叉视角* · [高清 PNG](../figures/png/04-alternatives.png) · [SVG 原图](../figures/04-alternatives.svg)
 
 | 候选 | 得到什么 | 丢失什么或容易重复什么 |
 |---|---|---|
@@ -103,9 +131,20 @@ flowchart LR
 
 <a id="fig-25"></a>
 
-![三个评价视角｜从问题推导观察量。同一证据可以支持多个问题。覆盖、检出、资源消耗各用自己的分母。](../figures/png/25-goals.png)
+```mermaid
+flowchart TD
+    root["三个评价视角"]:::head
+    root --> n0["有效性<br/>能否识别目标错误<br/>报告中有多少真实问题<br/>关键缺陷是否被遗漏"]:::mint
+    root --> n1["充分性<br/>应测规则有哪些<br/>实际到达了哪些场景<br/>哪些风险已获有效验证"]:::cool
+    root --> n2["成本<br/>模型与工具消耗<br/>端到端耗时与等待<br/>人工准备、干预与复核"]:::mint
+    classDef head fill:#153450,color:#ffffff,stroke:#153450
+    classDef cool fill:#e8f1fc,color:#153450,stroke:#28578b
+    classDef mint fill:#e3f5ef,color:#153450,stroke:#15685f
+```
 
-*图 25　三个评价视角｜从问题推导观察量* · [放大查看](../figures/png/25-goals.png) · [矢量原图](../figures/25-goals.svg)
+同一证据可以支持多个问题。覆盖、检出、资源消耗各用自己的分母。
+
+*图 25　三个评价视角｜从问题推导观察量* · [高清 PNG](../figures/png/25-goals.png) · [SVG 原图](../figures/25-goals.svg)
 
 已确认三个视角与方案 C。任务级交付、缺陷级检出、业务规则级范围建议并用。具体成功条件、严重度权重、人工基线、样本配比和发布门槛仍需依据场景决定。
 
