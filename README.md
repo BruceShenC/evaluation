@@ -32,6 +32,7 @@ flowchart TD
 | [专题 1.1　测试有效性](docs/agentqa-1.1-effectiveness.md) | 如何区分执行到达、识别错误与可信交付？ |
 | [专题 1.1.1　缺陷样本与评测方法](docs/agentqa-1.1.1-fault-sources.md) | 历史缺陷、专家注入和变异测试各能证明什么？ |
 | [专题　缺陷注入模型](docs/agentqa-fault-injection.md) · [研究全文](docs/agentqa-fault-injection-study.md) | 如何用产品缺陷评价 Web 和 API 测试能力？ |
+| [专题　API 缺陷分类反向验证](docs/agentqa-api-defects4rest-validation.md) · [V2 目录](docs/agentqa-api-fault-catalog-v2.md) | 607 条真实缺陷支持哪些模式？七个业务执行环节还存在哪些遗漏与交叉？ |
 | [02　充分性、有效性与指标推导](docs/02-coverage-and-metrics.md) | 两类分母如何分解损失，怎样避免重复计分？ |
 | [03　模型效果、成本与选型](docs/03-models-and-cost.md) | 如何做全流程、分阶段、动态路由与混合模型实验？ |
 | [04　任务、数据和分析计划](docs/04-study-design.md) | 评测材料怎么选、如何盲测、怎样复核评分？ |
