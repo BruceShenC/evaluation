@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="398" viewBox="0 0 1000 398" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>三种方法｜所给线索决定评价对象</title><desc>向 Agent 提供缺陷工单会将自主探索任务改变为已知问题复现。</desc>
+<rect x="0" y="0" width="1000" height="398" rx="0" fill="#f8fafc"/>
+<rect x="0" y="0" width="1000" height="64" rx="0" fill="#153450"/>
+<text x="26" y="42" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">三种方法｜所给线索决定评价对象</text>
+<text x="974" y="41" font-size="17" fill="#a9dfd7" font-weight="600" text-anchor="end">AgentQA   /   12</text>
+<rect x="25" y="82" width="182" height="72" rx="10" fill="#15685f"/>
+<text x="116" y="126" font-size="21" fill="white" font-weight="700" text-anchor="middle">历史任务</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M212 118L243 118"/>
+<path fill="#8196a9" transform="translate(243 118) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="257.3333333333333" y="82" width="204" height="72" rx="10" fill="#e3f5ef"/>
+<text x="359.3333333333333" y="126" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">原始需求或变更</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M466.3333333333333 118L497.3333333333333 118"/>
+<path fill="#8196a9" transform="translate(497.3333333333333 118) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="511.6666666666667" y="82" width="203" height="72" rx="10" fill="#e3f5ef"/>
+<text x="613.1666666666667" y="126" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">隐藏后续修复</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M719.6666666666667 118L750.6666666666667 118"/>
+<path fill="#8196a9" transform="translate(750.6666666666667 118) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="765" y="82" width="210" height="72" rx="10" fill="#e3f5ef"/>
+<text x="870" y="126" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">自主发现能力</text>
+<rect x="25" y="172" width="182" height="72" rx="10" fill="#28578b"/>
+<text x="116" y="216" font-size="21" fill="white" font-weight="700" text-anchor="middle">专家注入</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M212 208L243 208"/>
+<path fill="#8196a9" transform="translate(243 208) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="257.3333333333333" y="172" width="204" height="72" rx="10" fill="#e8f1fc"/>
+<text x="359.3333333333333" y="216" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">提取错误模式</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M466.3333333333333 208L497.3333333333333 208"/>
+<path fill="#8196a9" transform="translate(497.3333333333333 208) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="511.6666666666667" y="172" width="203" height="72" rx="10" fill="#e8f1fc"/>
+<text x="613.1666666666667" y="216" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">控制违规行为</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M719.6666666666667 208L750.6666666666667 208"/>
+<path fill="#8196a9" transform="translate(750.6666666666667 208) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="765" y="172" width="210" height="72" rx="10" fill="#e8f1fc"/>
+<text x="870" y="216" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">专项检错能力</text>
+<rect x="25" y="262" width="182" height="72" rx="10" fill="#844719"/>
+<text x="116" y="306" font-size="21" fill="white" font-weight="700" text-anchor="middle">变异测试</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M212 298L243 298"/>
+<path fill="#8196a9" transform="translate(243 298) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="257.3333333333333" y="262" width="204" height="72" rx="10" fill="#fff0dc"/>
+<text x="359.3333333333333" y="306" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">冻结原有测试</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M466.3333333333333 298L497.3333333333333 298"/>
+<path fill="#8196a9" transform="translate(497.3333333333333 298) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="511.6666666666667" y="262" width="203" height="72" rx="10" fill="#fff0dc"/>
+<text x="613.1666666666667" y="306" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">施加系列变化</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M719.6666666666667 298L750.6666666666667 298"/>
+<path fill="#8196a9" transform="translate(750.6666666666667 298) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="765" y="262" width="210" height="72" rx="10" fill="#fff0dc"/>
+<text x="870" y="306" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">测试辨别能力</text>
+<text x="500" y="378" font-size="18" fill="#405a70" font-weight="500" text-anchor="middle">向 Agent 提供缺陷工单会将自主探索任务改变为已知问题复现。</text>
+</svg>

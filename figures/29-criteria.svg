@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="372" viewBox="0 0 1000 372" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>测试充分性｜覆盖对象由任务目标决定</title><desc>覆盖分母需在比较前确定。人工用例、历史日志和代码都不是完整规格。</desc>
+<rect x="0" y="0" width="1000" height="372" rx="0" fill="#f8fafc"/>
+<rect x="0" y="0" width="1000" height="64" rx="0" fill="#153450"/>
+<text x="26" y="42" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">测试充分性｜覆盖对象由任务目标决定</text>
+<text x="974" y="41" font-size="17" fill="#a9dfd7" font-weight="600" text-anchor="end">AgentQA   /   29</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M500 64L500 89"/>
+<path stroke="#8196a9" stroke-width="2.5" d="M180 89L820 89"/>
+<path stroke="#8196a9" stroke-width="2.5" d="M180 89L180 111"/>
+<path fill="#8196a9" transform="translate(180 111) rotate(90)" d="M0 0L-10 -6V6Z"/>
+<rect x="27" y="113" width="306" height="201" rx="10" fill="#e3f5ef"/>
+<rect x="27" y="113" width="306" height="49" rx="10" fill="#15685f"/>
+<text x="180" y="146" font-size="23" fill="white" font-weight="700" text-anchor="middle">规格与结构</text>
+<text x="180" y="199" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">验收要求</text>
+<text x="180" y="241" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">分支与路径</text>
+<text x="180" y="283" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">变更影响范围</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M500 89L500 111"/>
+<path fill="#8196a9" transform="translate(500 111) rotate(90)" d="M0 0L-10 -6V6Z"/>
+<rect x="347" y="113" width="306" height="201" rx="10" fill="#e8f1fc"/>
+<rect x="347" y="113" width="306" height="49" rx="10" fill="#28578b"/>
+<text x="500" y="146" font-size="23" fill="white" font-weight="700" text-anchor="middle">业务模型</text>
+<text x="500" y="199" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">角色与数据</text>
+<text x="500" y="241" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">状态转换</text>
+<text x="500" y="283" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">跨流程一致性</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M820 89L820 111"/>
+<path fill="#8196a9" transform="translate(820 111) rotate(90)" d="M0 0L-10 -6V6Z"/>
+<rect x="667" y="113" width="306" height="201" rx="10" fill="#fff0dc"/>
+<rect x="667" y="113" width="306" height="49" rx="10" fill="#844719"/>
+<text x="820" y="146" font-size="23" fill="white" font-weight="700" text-anchor="middle">风险与故障</text>
+<text x="820" y="199" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">历史缺陷家族</text>
+<text x="820" y="241" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">低频高损失事件</text>
+<text x="820" y="283" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">异常补偿路径</text>
+<text x="500" y="352" font-size="18" fill="#405a70" font-weight="500" text-anchor="middle">覆盖分母需在比较前确定。人工用例、历史日志和代码都不是完整规格。</text>
+</svg>

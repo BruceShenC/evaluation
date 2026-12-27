@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="398" viewBox="0 0 1000 398" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>结论可信度｜逐项核对交付证据</title><desc>独立核对真实状态、Agent 所见及报告原文，能区分漏观察、误判和漏报。</desc>
+<rect x="0" y="0" width="1000" height="398" rx="0" fill="#f8fafc"/>
+<rect x="0" y="0" width="1000" height="64" rx="0" fill="#153450"/>
+<text x="26" y="42" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">结论可信度｜逐项核对交付证据</text>
+<text x="974" y="41" font-size="17" fill="#a9dfd7" font-weight="600" text-anchor="end">AgentQA   /   09</text>
+<rect x="25" y="82" width="220" height="72" rx="10" fill="#15685f"/>
+<text x="135" y="126" font-size="21" fill="white" font-weight="700" text-anchor="middle">产品行为</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M250 118L281 118"/>
+<path fill="#8196a9" transform="translate(281 118) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="289" y="82" width="310" height="72" rx="10" fill="#e3f5ef"/>
+<text x="444" y="126" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">需求与最终业务状态</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M604 118L635 118"/>
+<path fill="#8196a9" transform="translate(635 118) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="643" y="82" width="332" height="72" rx="10" fill="#e3f5ef"/>
+<text x="809" y="126" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">实际是否违反规则</text>
+<rect x="25" y="172" width="220" height="72" rx="10" fill="#28578b"/>
+<text x="135" y="216" font-size="21" fill="white" font-weight="700" text-anchor="middle">执行轨迹</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M250 208L281 208"/>
+<path fill="#8196a9" transform="translate(281 208) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="289" y="172" width="310" height="72" rx="10" fill="#e8f1fc"/>
+<text x="444" y="216" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">动作、时间窗和关键观察</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M604 208L635 208"/>
+<path fill="#8196a9" transform="translate(635 208) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="643" y="172" width="332" height="72" rx="10" fill="#e8f1fc"/>
+<text x="809" y="216" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">Agent 是否取得判断证据</text>
+<rect x="25" y="262" width="220" height="72" rx="10" fill="#844719"/>
+<text x="135" y="306" font-size="21" fill="white" font-weight="700" text-anchor="middle">最终报告</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M250 298L281 298"/>
+<path fill="#8196a9" transform="translate(281 298) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="289" y="262" width="310" height="72" rx="10" fill="#fff0dc"/>
+<text x="444" y="306" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">偏差、复现步骤与剩余风险</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M604 298L635 298"/>
+<path fill="#8196a9" transform="translate(635 298) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="643" y="262" width="332" height="72" rx="10" fill="#fff0dc"/>
+<text x="809" y="306" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">结论是否超出验证范围</text>
+<text x="500" y="378" font-size="18" fill="#405a70" font-weight="500" text-anchor="middle">独立核对真实状态、Agent 所见及报告原文，能区分漏观察、误判和漏报。</text>
+</svg>

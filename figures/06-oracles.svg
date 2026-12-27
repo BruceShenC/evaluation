@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="398" viewBox="0 0 1000 398" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>双重判断｜谁来判断 Agent 的结论</title><desc>两条证据链独立核对。隐藏账目可证实事实，但不能补作 Agent 自己的观察。</desc>
+<rect x="0" y="0" width="1000" height="398" rx="0" fill="#f8fafc"/>
+<rect x="0" y="0" width="1000" height="64" rx="0" fill="#153450"/>
+<text x="26" y="42" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">双重判断｜谁来判断 Agent 的结论</text>
+<text x="974" y="41" font-size="17" fill="#a9dfd7" font-weight="600" text-anchor="end">AgentQA   /   06</text>
+<rect x="25" y="82" width="220" height="72" rx="10" fill="#15685f"/>
+<text x="135" y="126" font-size="21" fill="white" font-weight="700" text-anchor="middle">Agent 判断</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M250 118L281 118"/>
+<path fill="#8196a9" transform="translate(281 118) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="289" y="82" width="310" height="72" rx="10" fill="#e3f5ef"/>
+<text x="444" y="126" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">需求与可见业务证据</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M604 118L635 118"/>
+<path fill="#8196a9" transform="translate(635 118) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="643" y="82" width="332" height="72" rx="10" fill="#e3f5ef"/>
+<text x="809" y="126" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">形成预期并报告偏差</text>
+<rect x="25" y="172" width="220" height="72" rx="10" fill="#28578b"/>
+<text x="135" y="216" font-size="21" fill="white" font-weight="700" text-anchor="middle">评测方判断</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M250 208L281 208"/>
+<path fill="#8196a9" transform="translate(281 208) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="289" y="172" width="310" height="72" rx="10" fill="#e8f1fc"/>
+<text x="444" y="216" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">独立规则与真实业务状态</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M604 208L635 208"/>
+<path fill="#8196a9" transform="translate(635 208) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="643" y="172" width="332" height="72" rx="10" fill="#e8f1fc"/>
+<text x="809" y="216" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">确认真实偏差与合法结果</text>
+<rect x="25" y="262" width="220" height="72" rx="10" fill="#844719"/>
+<text x="135" y="306" font-size="21" fill="white" font-weight="700" text-anchor="middle">对照裁决</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M250 298L281 298"/>
+<path fill="#8196a9" transform="translate(281 298) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="289" y="262" width="310" height="72" rx="10" fill="#fff0dc"/>
+<text x="444" y="306" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">匹配业务前提、现象与证据</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M604 298L635 298"/>
+<path fill="#8196a9" transform="translate(635 298) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="643" y="262" width="332" height="72" rx="10" fill="#fff0dc"/>
+<text x="809" y="306" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">正确检出、误报、漏检或待定</text>
+<text x="500" y="378" font-size="18" fill="#405a70" font-weight="500" text-anchor="middle">两条证据链独立核对。隐藏账目可证实事实，但不能补作 Agent 自己的观察。</text>
+</svg>

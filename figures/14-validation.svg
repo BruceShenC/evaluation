@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="398" viewBox="0 0 1000 398" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>评测方法也需要验证｜检验合成样本的代表性</title><desc>按根因与任务家族隔离，防止同一错误同时成为命题依据和验收答案。</desc>
+<rect x="0" y="0" width="1000" height="398" rx="0" fill="#f8fafc"/>
+<rect x="0" y="0" width="1000" height="64" rx="0" fill="#153450"/>
+<text x="26" y="42" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">评测方法也需要验证｜检验合成样本的代表性</text>
+<text x="974" y="41" font-size="17" fill="#a9dfd7" font-weight="600" text-anchor="end">AgentQA   /   14</text>
+<rect x="25" y="82" width="220" height="72" rx="10" fill="#15685f"/>
+<text x="135" y="126" font-size="21" fill="white" font-weight="700" text-anchor="middle">开发家族</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M250 118L281 118"/>
+<path fill="#8196a9" transform="translate(281 118) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="289" y="82" width="310" height="72" rx="10" fill="#e3f5ef"/>
+<text x="444" y="126" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">提取历史错误模式</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M604 118L635 118"/>
+<path fill="#8196a9" transform="translate(635 118) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="643" y="82" width="332" height="72" rx="10" fill="#e3f5ef"/>
+<text x="809" y="126" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">定向注入与变异测评</text>
+<rect x="25" y="172" width="220" height="72" rx="10" fill="#28578b"/>
+<text x="135" y="216" font-size="21" fill="white" font-weight="700" text-anchor="middle">独立留出家族</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M250 208L281 208"/>
+<path fill="#8196a9" transform="translate(281 208) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="289" y="172" width="310" height="72" rx="10" fill="#e8f1fc"/>
+<text x="444" y="216" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">恢复历史任务，不提供答案</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M604 208L635 208"/>
+<path fill="#8196a9" transform="translate(635 208) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="643" y="172" width="332" height="72" rx="10" fill="#e8f1fc"/>
+<text x="809" y="216" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">核对真实检出与严重漏检</text>
+<rect x="25" y="262" width="220" height="72" rx="10" fill="#844719"/>
+<text x="135" y="306" font-size="21" fill="white" font-weight="700" text-anchor="middle">对比两组表现</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M250 298L281 298"/>
+<path fill="#8196a9" transform="translate(281 298) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="289" y="262" width="310" height="72" rx="10" fill="#fff0dc"/>
+<text x="444" y="306" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">模型顺序、独有命中、版本收益</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M604 298L635 298"/>
+<path fill="#8196a9" transform="translate(635 298) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="643" y="262" width="332" height="72" rx="10" fill="#fff0dc"/>
+<text x="809" y="306" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">判断适用范围与失效条件</text>
+<text x="500" y="378" font-size="18" fill="#405a70" font-weight="500" text-anchor="middle">按根因与任务家族隔离，防止同一错误同时成为命题依据和验收答案。</text>
+</svg>

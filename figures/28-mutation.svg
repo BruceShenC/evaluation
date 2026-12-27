@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="398" viewBox="0 0 1000 398" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>变异体如何判定｜先确认原有测试在基线上通过</title><desc>只有行为可区别且属于任务范围的有效变异体，才能用于衡量业务检错能力。</desc>
+<rect x="0" y="0" width="1000" height="398" rx="0" fill="#f8fafc"/>
+<rect x="0" y="0" width="1000" height="64" rx="0" fill="#153450"/>
+<text x="26" y="42" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">变异体如何判定｜先确认原有测试在基线上通过</text>
+<text x="974" y="41" font-size="17" fill="#a9dfd7" font-weight="600" text-anchor="end">AgentQA   /   28</text>
+<rect x="25" y="82" width="220" height="72" rx="10" fill="#15685f"/>
+<text x="135" y="126" font-size="21" fill="white" font-weight="700" text-anchor="middle">目标变化</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M250 118L281 118"/>
+<path fill="#8196a9" transform="translate(281 118) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="289" y="82" width="310" height="72" rx="10" fill="#e3f5ef"/>
+<text x="444" y="126" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">相同测试因目标差异失败</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M604 118L635 118"/>
+<path fill="#8196a9" transform="translate(635 118) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="643" y="82" width="332" height="72" rx="10" fill="#e3f5ef"/>
+<text x="809" y="126" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">杀死该变异体</text>
+<rect x="25" y="172" width="220" height="72" rx="10" fill="#28578b"/>
+<text x="135" y="216" font-size="21" fill="white" font-weight="700" text-anchor="middle">遗漏的变化</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M250 208L281 208"/>
+<path fill="#8196a9" transform="translate(281 208) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="289" y="172" width="310" height="72" rx="10" fill="#e8f1fc"/>
+<text x="444" y="216" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">已知行为改变，测试仍通过</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M604 208L635 208"/>
+<path fill="#8196a9" transform="translate(635 208) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="643" y="172" width="332" height="72" rx="10" fill="#e8f1fc"/>
+<text x="809" y="216" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">存活，回查路径和断言</text>
+<rect x="25" y="262" width="220" height="72" rx="10" fill="#844719"/>
+<text x="135" y="306" font-size="21" fill="white" font-weight="700" text-anchor="middle">无可观察变化</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M250 298L281 298"/>
+<path fill="#8196a9" transform="translate(281 298) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="289" y="262" width="310" height="72" rx="10" fill="#fff0dc"/>
+<text x="444" y="306" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">确认等价或尚不能定性</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M604 298L635 298"/>
+<path fill="#8196a9" transform="translate(635 298) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="643" y="262" width="332" height="72" rx="10" fill="#fff0dc"/>
+<text x="809" y="306" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">分别排除或列为未决</text>
+<text x="500" y="378" font-size="18" fill="#405a70" font-weight="500" text-anchor="middle">只有行为可区别且属于任务范围的有效变异体，才能用于衡量业务检错能力。</text>
+</svg>

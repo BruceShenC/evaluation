@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="372" viewBox="0 0 1000 372" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>统一指标体系｜按分析用途组织交叉视角</title><desc>有效性、充分性与成本共享观测数据。每个事实只计一次。</desc>
+<rect x="0" y="0" width="1000" height="372" rx="0" fill="#f8fafc"/>
+<rect x="0" y="0" width="1000" height="64" rx="0" fill="#153450"/>
+<text x="26" y="42" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">统一指标体系｜按分析用途组织交叉视角</text>
+<text x="974" y="41" font-size="17" fill="#a9dfd7" font-weight="600" text-anchor="end">AgentQA   /   18</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M500 64L500 89"/>
+<path stroke="#8196a9" stroke-width="2.5" d="M140 89L860 89"/>
+<path stroke="#8196a9" stroke-width="2.5" d="M140 89L140 111"/>
+<path fill="#8196a9" transform="translate(140 111) rotate(90)" d="M0 0L-10 -6V6Z"/>
+<rect x="27" y="113" width="226" height="201" rx="10" fill="#e3f5ef"/>
+<rect x="27" y="113" width="226" height="49" rx="10" fill="#15685f"/>
+<text x="140" y="146" font-size="23" fill="white" font-weight="700" text-anchor="middle">结果指标</text>
+<text x="140" y="199" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">已知缺陷召回</text>
+<text x="140" y="241" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">报告精确率</text>
+<text x="140" y="283" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">有效覆盖与总费用</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M380 89L380 111"/>
+<path fill="#8196a9" transform="translate(380 111) rotate(90)" d="M0 0L-10 -6V6Z"/>
+<rect x="267" y="113" width="226" height="201" rx="10" fill="#e8f1fc"/>
+<rect x="267" y="113" width="226" height="49" rx="10" fill="#28578b"/>
+<text x="380" y="146" font-size="23" fill="white" font-weight="700" text-anchor="middle">过程指标</text>
+<text x="380" y="199" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">用例设计覆盖</text>
+<text x="380" y="241" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">阶段执行到达</text>
+<text x="380" y="283" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">工具和模型用量</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M620 89L620 111"/>
+<path fill="#8196a9" transform="translate(620 111) rotate(90)" d="M0 0L-10 -6V6Z"/>
+<rect x="507" y="113" width="226" height="201" rx="10" fill="#fff0dc"/>
+<rect x="507" y="113" width="226" height="49" rx="10" fill="#844719"/>
+<text x="620" y="146" font-size="23" fill="white" font-weight="700" text-anchor="middle">诊断指标</text>
+<text x="620" y="199" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">有证据后的识别率</text>
+<text x="620" y="241" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">阻断与交付损失</text>
+<text x="620" y="283" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">重试与人工依赖</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M860 89L860 111"/>
+<path fill="#8196a9" transform="translate(860 111) rotate(90)" d="M0 0L-10 -6V6Z"/>
+<rect x="747" y="113" width="226" height="201" rx="10" fill="#f4ecf9"/>
+<rect x="747" y="113" width="226" height="49" rx="10" fill="#67487a"/>
+<text x="860" y="146" font-size="23" fill="white" font-weight="700" text-anchor="middle">效率指标</text>
+<text x="860" y="199" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">单位检出成本</text>
+<text x="860" y="241" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">单位有效验证成本</text>
+<text x="860" y="283" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">升级的边际收益</text>
+<text x="500" y="352" font-size="18" fill="#405a70" font-weight="500" text-anchor="middle">有效性、充分性与成本共享观测数据。每个事实只计一次。</text>
+</svg>

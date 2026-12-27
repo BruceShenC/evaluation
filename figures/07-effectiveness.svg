@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="372" viewBox="0 0 1000 372" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>测试有效性｜从一项检查到一次交付</title><desc>同一个问题在三个层次各有证据，最终缺陷只统计一次。</desc>
+<rect x="0" y="0" width="1000" height="372" rx="0" fill="#f8fafc"/>
+<rect x="0" y="0" width="1000" height="64" rx="0" fill="#153450"/>
+<text x="26" y="42" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">测试有效性｜从一项检查到一次交付</text>
+<text x="974" y="41" font-size="17" fill="#a9dfd7" font-weight="600" text-anchor="end">AgentQA   /   07</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M500 64L500 89"/>
+<path stroke="#8196a9" stroke-width="2.5" d="M180 89L820 89"/>
+<path stroke="#8196a9" stroke-width="2.5" d="M180 89L180 111"/>
+<path fill="#8196a9" transform="translate(180 111) rotate(90)" d="M0 0L-10 -6V6Z"/>
+<rect x="27" y="113" width="306" height="201" rx="10" fill="#e3f5ef"/>
+<rect x="27" y="113" width="306" height="49" rx="10" fill="#15685f"/>
+<text x="180" y="146" font-size="23" fill="white" font-weight="700" text-anchor="middle">测试辨别力</text>
+<text x="180" y="199" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">输入能否触发目标错误</text>
+<text x="180" y="241" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">是否获取关键业务状态</text>
+<text x="180" y="283" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">能否同时接受正确行为</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M500 89L500 111"/>
+<path fill="#8196a9" transform="translate(500 111) rotate(90)" d="M0 0L-10 -6V6Z"/>
+<rect x="347" y="113" width="306" height="201" rx="10" fill="#e8f1fc"/>
+<rect x="347" y="113" width="306" height="49" rx="10" fill="#28578b"/>
+<text x="500" y="146" font-size="23" fill="white" font-weight="700" text-anchor="middle">自主发现</text>
+<text x="500" y="199" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">是否自行设计相关场景</text>
+<text x="500" y="241" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">能否判断观察到的偏差</text>
+<text x="500" y="283" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">是否遗漏关键缺陷</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M820 89L820 111"/>
+<path fill="#8196a9" transform="translate(820 111) rotate(90)" d="M0 0L-10 -6V6Z"/>
+<rect x="667" y="113" width="306" height="201" rx="10" fill="#fff0dc"/>
+<rect x="667" y="113" width="306" height="49" rx="10" fill="#844719"/>
+<text x="820" y="146" font-size="23" fill="white" font-weight="700" text-anchor="middle">交付可信度</text>
+<text x="820" y="199" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">结论能否追溯证据</text>
+<text x="820" y="241" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">复现条件是否完整</text>
+<text x="820" y="283" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">有没有说明未测风险</text>
+<text x="500" y="352" font-size="18" fill="#405a70" font-weight="500" text-anchor="middle">同一个问题在三个层次各有证据，最终缺陷只统计一次。</text>
+</svg>

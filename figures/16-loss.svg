@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="505" viewBox="0 0 1000 505" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>缺陷发现漏斗｜从 100 个已知目标到 45 个有据报告</title><desc>示意数据，单位为同一批目标缺陷。每阶段只解释该阶段新增的损失。</desc>
+<rect x="0" y="0" width="1000" height="505" rx="0" fill="#f8fafc"/>
+<rect x="0" y="0" width="1000" height="64" rx="0" fill="#153450"/>
+<text x="26" y="42" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">缺陷发现漏斗｜从 100 个已知目标到 45 个有据报告</text>
+<text x="974" y="41" font-size="17" fill="#a9dfd7" font-weight="600" text-anchor="end">AgentQA   /   16</text>
+<text x="28" y="113" font-size="20" fill="#153450" font-weight="600" text-anchor="start">适用目标</text>
+<rect x="228" y="84" width="490" height="42" rx="5" fill="#e4ebf2"/>
+<rect x="228" y="84" width="490.00000000000006" height="42" rx="5" fill="#28578b"/>
+<text x="241" y="113" font-size="21" fill="white" font-weight="700" text-anchor="start">100</text>
+<text x="750" y="112" font-size="19" fill="#844719" font-weight="500" text-anchor="start">事先确认可检</text>
+<text x="28" y="173" font-size="20" fill="#153450" font-weight="600" text-anchor="start">已设计场景</text>
+<rect x="228" y="144" width="490" height="42" rx="5" fill="#e4ebf2"/>
+<rect x="228" y="144" width="392" height="42" rx="5" fill="#28578b"/>
+<text x="241" y="173" font-size="21" fill="white" font-weight="700" text-anchor="start">80</text>
+<text x="750" y="172" font-size="19" fill="#844719" font-weight="500" text-anchor="start">遗漏 20 个</text>
+<text x="28" y="233" font-size="20" fill="#153450" font-weight="600" text-anchor="start">实际到达</text>
+<rect x="228" y="204" width="490" height="42" rx="5" fill="#e4ebf2"/>
+<rect x="228" y="204" width="343" height="42" rx="5" fill="#28578b"/>
+<text x="241" y="233" font-size="21" fill="white" font-weight="700" text-anchor="start">70</text>
+<text x="750" y="232" font-size="19" fill="#844719" font-weight="500" text-anchor="start">未到达 10 个</text>
+<text x="28" y="293" font-size="20" fill="#153450" font-weight="600" text-anchor="start">取得判断证据</text>
+<rect x="228" y="264" width="490" height="42" rx="5" fill="#e4ebf2"/>
+<rect x="228" y="264" width="294" height="42" rx="5" fill="#28578b"/>
+<text x="241" y="293" font-size="21" fill="white" font-weight="700" text-anchor="start">60</text>
+<text x="750" y="292" font-size="19" fill="#844719" font-weight="500" text-anchor="start">未取得证据 10 个</text>
+<text x="28" y="353" font-size="20" fill="#153450" font-weight="600" text-anchor="start">正确识别</text>
+<rect x="228" y="324" width="490" height="42" rx="5" fill="#e4ebf2"/>
+<rect x="228" y="324" width="235.20000000000002" height="42" rx="5" fill="#15685f"/>
+<text x="241" y="353" font-size="21" fill="white" font-weight="700" text-anchor="start">48</text>
+<text x="750" y="352" font-size="19" fill="#844719" font-weight="500" text-anchor="start">判断损失 12 个</text>
+<text x="28" y="413" font-size="20" fill="#153450" font-weight="600" text-anchor="start">有据报告</text>
+<rect x="228" y="384" width="490" height="42" rx="5" fill="#e4ebf2"/>
+<rect x="228" y="384" width="220.50000000000003" height="42" rx="5" fill="#15685f"/>
+<text x="241" y="413" font-size="21" fill="white" font-weight="700" text-anchor="start">45</text>
+<text x="750" y="412" font-size="19" fill="#844719" font-weight="500" text-anchor="start">交付损失 3 个</text>
+<text x="500" y="485" font-size="18" fill="#405a70" font-weight="500" text-anchor="middle">示意数据，单位为同一批目标缺陷。每阶段只解释该阶段新增的损失。</text>
+</svg>

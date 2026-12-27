@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="372" viewBox="0 0 1000 372" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>样本分类｜来源、构造方式与评价方法</title><desc>三类可以重叠。专家手工修改比较符，既可属于手工注入，也可用于变异分析。</desc>
+<rect x="0" y="0" width="1000" height="372" rx="0" fill="#f8fafc"/>
+<rect x="0" y="0" width="1000" height="64" rx="0" fill="#153450"/>
+<text x="26" y="42" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">样本分类｜来源、构造方式与评价方法</text>
+<text x="974" y="41" font-size="17" fill="#a9dfd7" font-weight="600" text-anchor="end">AgentQA   /   10</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M500 64L500 89"/>
+<path stroke="#8196a9" stroke-width="2.5" d="M180 89L820 89"/>
+<path stroke="#8196a9" stroke-width="2.5" d="M180 89L180 111"/>
+<path fill="#8196a9" transform="translate(180 111) rotate(90)" d="M0 0L-10 -6V6Z"/>
+<rect x="27" y="113" width="306" height="201" rx="10" fill="#e3f5ef"/>
+<rect x="27" y="113" width="306" height="49" rx="10" fill="#15685f"/>
+<text x="180" y="146" font-size="23" fill="white" font-weight="700" text-anchor="middle">真实历史缺陷</text>
+<text x="180" y="199" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">生产事故</text>
+<text x="180" y="241" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">测试阶段真实缺陷</text>
+<text x="180" y="283" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">版本回归</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M500 89L500 111"/>
+<path fill="#8196a9" transform="translate(500 111) rotate(90)" d="M0 0L-10 -6V6Z"/>
+<rect x="347" y="113" width="306" height="201" rx="10" fill="#e8f1fc"/>
+<rect x="347" y="113" width="306" height="49" rx="10" fill="#28578b"/>
+<text x="500" y="146" font-size="23" fill="white" font-weight="700" text-anchor="middle">专家定向注入</text>
+<text x="500" y="199" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">来自真实错误模式</text>
+<text x="500" y="241" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">可控触发条件</text>
+<text x="500" y="283" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">可对照的业务偏差</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M820 89L820 111"/>
+<path fill="#8196a9" transform="translate(820 111) rotate(90)" d="M0 0L-10 -6V6Z"/>
+<rect x="667" y="113" width="306" height="201" rx="10" fill="#fff0dc"/>
+<rect x="667" y="113" width="306" height="49" rx="10" fill="#844719"/>
+<text x="820" y="146" font-size="23" fill="white" font-weight="700" text-anchor="middle">系统变异</text>
+<text x="820" y="199" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">语法与逻辑算子</text>
+<text x="820" y="241" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">业务语义转换</text>
+<text x="820" y="283" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">模型定向生成</text>
+<text x="500" y="352" font-size="18" fill="#405a70" font-weight="500" text-anchor="middle">三类可以重叠。专家手工修改比较符，既可属于手工注入，也可用于变异分析。</text>
+</svg>

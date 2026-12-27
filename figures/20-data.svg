@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="488" viewBox="0 0 1000 488" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>四类数据｜各自能证明什么</title><desc>以任务关联版本与输入，以每次运行关联观察、报告、调用和账单。</desc>
+<rect x="0" y="0" width="1000" height="488" rx="0" fill="#f8fafc"/>
+<rect x="0" y="0" width="1000" height="64" rx="0" fill="#153450"/>
+<text x="26" y="42" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">四类数据｜各自能证明什么</text>
+<text x="974" y="41" font-size="17" fill="#a9dfd7" font-weight="600" text-anchor="end">AgentQA   /   20</text>
+<rect x="25" y="82" width="220" height="72" rx="10" fill="#15685f"/>
+<text x="135" y="126" font-size="21" fill="white" font-weight="700" text-anchor="middle">任务快照</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M250 118L281 118"/>
+<path fill="#8196a9" transform="translate(281 118) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="289" y="82" width="310" height="72" rx="10" fill="#e3f5ef"/>
+<text x="444" y="126" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">需求、PR、版本、渠道</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M604 118L635 118"/>
+<path fill="#8196a9" transform="translate(635 118) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="643" y="82" width="332" height="72" rx="10" fill="#e3f5ef"/>
+<text x="809" y="126" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">可比的任务与约束</text>
+<rect x="25" y="172" width="220" height="72" rx="10" fill="#28578b"/>
+<text x="135" y="216" font-size="21" fill="white" font-weight="700" text-anchor="middle">隐藏答案</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M250 208L281 208"/>
+<path fill="#8196a9" transform="translate(281 208) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="289" y="172" width="310" height="72" rx="10" fill="#e8f1fc"/>
+<text x="444" y="216" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">规则、对照、严重度</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M604 208L635 208"/>
+<path fill="#8196a9" transform="translate(635 208) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="643" y="172" width="332" height="72" rx="10" fill="#e8f1fc"/>
+<text x="809" y="216" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">已确认的行为与目标缺陷</text>
+<rect x="25" y="262" width="220" height="72" rx="10" fill="#844719"/>
+<text x="135" y="306" font-size="21" fill="white" font-weight="700" text-anchor="middle">运行轨迹</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M250 298L281 298"/>
+<path fill="#8196a9" transform="translate(281 298) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="289" y="262" width="310" height="72" rx="10" fill="#fff0dc"/>
+<text x="444" y="306" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">动作、断言、证据、报告</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M604 298L635 298"/>
+<path fill="#8196a9" transform="translate(635 298) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="643" y="262" width="332" height="72" rx="10" fill="#fff0dc"/>
+<text x="809" y="306" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">缺陷发现过程与损失位置</text>
+<rect x="25" y="352" width="220" height="72" rx="10" fill="#67487a"/>
+<text x="135" y="396" font-size="21" fill="white" font-weight="700" text-anchor="middle">成本明细</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M250 388L281 388"/>
+<path fill="#8196a9" transform="translate(281 388) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="289" y="352" width="310" height="72" rx="10" fill="#f4ecf9"/>
+<text x="444" y="396" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">用量、重试、人工、耗时</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M604 388L635 388"/>
+<path fill="#8196a9" transform="translate(635 388) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="643" y="352" width="332" height="72" rx="10" fill="#f4ecf9"/>
+<text x="809" y="396" font-size="21" fill="#153450" font-weight="500" text-anchor="middle">核验实际资源投入</text>
+<text x="500" y="468" font-size="18" fill="#405a70" font-weight="500" text-anchor="middle">以任务关联版本与输入，以每次运行关联观察、报告、调用和账单。</text>
+</svg>

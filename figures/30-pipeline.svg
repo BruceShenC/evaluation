@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>端到端任务｜从变更意图到质量结论</title><desc>入口可以是需求或引入变更的 PR。GUI 和 API 均需观察有业务意义的结果。</desc>
+<rect x="0" y="0" width="1000" height="320" rx="0" fill="#f8fafc"/>
+<rect x="0" y="0" width="1000" height="64" rx="0" fill="#153450"/>
+<text x="26" y="42" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">端到端任务｜从变更意图到质量结论</text>
+<text x="974" y="41" font-size="17" fill="#a9dfd7" font-weight="600" text-anchor="end">AgentQA   /   30</text>
+<rect x="28" y="102" width="168" height="140" rx="10" fill="#e3f5ef"/>
+<text x="112" y="157" font-size="22" fill="#15685f" font-weight="700" text-anchor="middle">任务入口</text>
+<text x="112" y="202" font-size="19" fill="#153450" font-weight="500" text-anchor="middle">需求或 PR</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M199 172L219 172"/>
+<path fill="#8196a9" transform="translate(219 172) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="222" y="102" width="168" height="140" rx="10" fill="#e8f1fc"/>
+<text x="306" y="157" font-size="22" fill="#28578b" font-weight="700" text-anchor="middle">测试设计</text>
+<text x="306" y="202" font-size="19" fill="#153450" font-weight="500" text-anchor="middle">分析与用例</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M393 172L413 172"/>
+<path fill="#8196a9" transform="translate(413 172) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="416" y="102" width="168" height="140" rx="10" fill="#fff0dc"/>
+<text x="500" y="157" font-size="22" fill="#844719" font-weight="700" text-anchor="middle">环境准备</text>
+<text x="500" y="202" font-size="19" fill="#153450" font-weight="500" text-anchor="middle">部署与数据</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M587 172L607 172"/>
+<path fill="#8196a9" transform="translate(607 172) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="610" y="102" width="168" height="140" rx="10" fill="#f4ecf9"/>
+<text x="694" y="157" font-size="22" fill="#67487a" font-weight="700" text-anchor="middle">业务执行</text>
+<text x="694" y="202" font-size="19" fill="#153450" font-weight="500" text-anchor="middle">GUI 或 API</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M781 172L801 172"/>
+<path fill="#8196a9" transform="translate(801 172) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="804" y="102" width="168" height="140" rx="10" fill="#e3f5ef"/>
+<text x="888" y="157" font-size="22" fill="#15685f" font-weight="700" text-anchor="middle">结果交付</text>
+<text x="888" y="202" font-size="19" fill="#153450" font-weight="500" text-anchor="middle">检出与报告</text>
+<text x="500" y="300" font-size="18" fill="#405a70" font-weight="500" text-anchor="middle">入口可以是需求或引入变更的 PR。GUI 和 API 均需观察有业务意义的结果。</text>
+</svg>

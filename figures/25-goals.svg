@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="372" viewBox="0 0 1000 372" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>三个评价视角｜从问题推导观察量</title><desc>同一证据可以支持多个问题。覆盖、检出、资源消耗各用自己的分母。</desc>
+<rect x="0" y="0" width="1000" height="372" rx="0" fill="#f8fafc"/>
+<rect x="0" y="0" width="1000" height="64" rx="0" fill="#153450"/>
+<text x="26" y="42" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">三个评价视角｜从问题推导观察量</text>
+<text x="974" y="41" font-size="17" fill="#a9dfd7" font-weight="600" text-anchor="end">AgentQA   /   25</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M500 64L500 89"/>
+<path stroke="#8196a9" stroke-width="2.5" d="M180 89L820 89"/>
+<path stroke="#8196a9" stroke-width="2.5" d="M180 89L180 111"/>
+<path fill="#8196a9" transform="translate(180 111) rotate(90)" d="M0 0L-10 -6V6Z"/>
+<rect x="27" y="113" width="306" height="201" rx="10" fill="#e3f5ef"/>
+<rect x="27" y="113" width="306" height="49" rx="10" fill="#15685f"/>
+<text x="180" y="146" font-size="23" fill="white" font-weight="700" text-anchor="middle">有效性</text>
+<text x="180" y="199" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">能否识别目标错误</text>
+<text x="180" y="241" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">报告中有多少真实问题</text>
+<text x="180" y="283" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">关键缺陷是否被遗漏</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M500 89L500 111"/>
+<path fill="#8196a9" transform="translate(500 111) rotate(90)" d="M0 0L-10 -6V6Z"/>
+<rect x="347" y="113" width="306" height="201" rx="10" fill="#e8f1fc"/>
+<rect x="347" y="113" width="306" height="49" rx="10" fill="#28578b"/>
+<text x="500" y="146" font-size="23" fill="white" font-weight="700" text-anchor="middle">充分性</text>
+<text x="500" y="199" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">应测规则有哪些</text>
+<text x="500" y="241" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">实际到达了哪些场景</text>
+<text x="500" y="283" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">哪些风险已获有效验证</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M820 89L820 111"/>
+<path fill="#8196a9" transform="translate(820 111) rotate(90)" d="M0 0L-10 -6V6Z"/>
+<rect x="667" y="113" width="306" height="201" rx="10" fill="#fff0dc"/>
+<rect x="667" y="113" width="306" height="49" rx="10" fill="#844719"/>
+<text x="820" y="146" font-size="23" fill="white" font-weight="700" text-anchor="middle">成本</text>
+<text x="820" y="199" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">模型与工具消耗</text>
+<text x="820" y="241" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">端到端耗时与等待</text>
+<text x="820" y="283" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">人工准备、干预与复核</text>
+<text x="500" y="352" font-size="18" fill="#405a70" font-weight="500" text-anchor="middle">同一证据可以支持多个问题。覆盖、检出、资源消耗各用自己的分母。</text>
+</svg>

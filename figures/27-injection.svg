@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>专家注入｜把历史问题转化为受控反例</title><desc>先确认正确版本的可接受行为，避免把实现细节或意外报错当成目标偏差。</desc>
+<rect x="0" y="0" width="1000" height="320" rx="0" fill="#f8fafc"/>
+<rect x="0" y="0" width="1000" height="64" rx="0" fill="#153450"/>
+<text x="26" y="42" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">专家注入｜把历史问题转化为受控反例</text>
+<text x="974" y="41" font-size="17" fill="#a9dfd7" font-weight="600" text-anchor="end">AgentQA   /   27</text>
+<rect x="28" y="102" width="168" height="140" rx="10" fill="#e3f5ef"/>
+<text x="112" y="157" font-size="22" fill="#15685f" font-weight="700" text-anchor="middle">真实缺陷</text>
+<text x="112" y="202" font-size="19" fill="#153450" font-weight="500" text-anchor="middle">分析原始案例</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M199 172L219 172"/>
+<path fill="#8196a9" transform="translate(219 172) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="222" y="102" width="168" height="140" rx="10" fill="#e8f1fc"/>
+<text x="306" y="157" font-size="22" fill="#28578b" font-weight="700" text-anchor="middle">错误模式</text>
+<text x="306" y="202" font-size="19" fill="#153450" font-weight="500" text-anchor="middle">抽取共性</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M393 172L413 172"/>
+<path fill="#8196a9" transform="translate(413 172) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="416" y="102" width="168" height="140" rx="10" fill="#fff0dc"/>
+<text x="500" y="157" font-size="22" fill="#844719" font-weight="700" text-anchor="middle">专家设计</text>
+<text x="500" y="202" font-size="19" fill="#153450" font-weight="500" text-anchor="middle">控制触发条件</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M587 172L607 172"/>
+<path fill="#8196a9" transform="translate(607 172) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="610" y="102" width="168" height="140" rx="10" fill="#f4ecf9"/>
+<text x="694" y="157" font-size="22" fill="#67487a" font-weight="700" text-anchor="middle">正反对照</text>
+<text x="694" y="202" font-size="19" fill="#153450" font-weight="500" text-anchor="middle">核验合规与违规</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M781 172L801 172"/>
+<path fill="#8196a9" transform="translate(801 172) rotate(0)" d="M0 0L-10 -6V6Z"/>
+<rect x="804" y="102" width="168" height="140" rx="10" fill="#e3f5ef"/>
+<text x="888" y="157" font-size="22" fill="#15685f" font-weight="700" text-anchor="middle">专项评价</text>
+<text x="888" y="202" font-size="19" fill="#153450" font-weight="500" text-anchor="middle">分析命中和误报</text>
+<text x="500" y="300" font-size="18" fill="#405a70" font-weight="500" text-anchor="middle">先确认正确版本的可接受行为，避免把实现细节或意外报错当成目标偏差。</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="372" viewBox="0 0 1000 372" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>方案 C｜三类问题分别评价</title><desc>核心视角可以交叉。安全与授权约束单独判定，不能通过其他得分抵消。</desc>
+<rect x="0" y="0" width="1000" height="372" rx="0" fill="#f8fafc"/>
+<rect x="0" y="0" width="1000" height="64" rx="0" fill="#153450"/>
+<text x="26" y="42" font-size="26" fill="#ffffff" font-weight="700" text-anchor="start">方案 C｜三类问题分别评价</text>
+<text x="974" y="41" font-size="17" fill="#a9dfd7" font-weight="600" text-anchor="end">AgentQA   /   02</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M500 64L500 89"/>
+<path stroke="#8196a9" stroke-width="2.5" d="M180 89L820 89"/>
+<path stroke="#8196a9" stroke-width="2.5" d="M180 89L180 111"/>
+<path fill="#8196a9" transform="translate(180 111) rotate(90)" d="M0 0L-10 -6V6Z"/>
+<rect x="27" y="113" width="306" height="201" rx="10" fill="#e3f5ef"/>
+<rect x="27" y="113" width="306" height="49" rx="10" fill="#15685f"/>
+<text x="180" y="146" font-size="23" fill="white" font-weight="700" text-anchor="middle">核心评价视角</text>
+<text x="180" y="199" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">有效性 · 能否发现真问题</text>
+<text x="180" y="241" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">充分性 · 验证了哪些要求</text>
+<text x="180" y="283" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">成本 · 付出了多少资源</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M500 89L500 111"/>
+<path fill="#8196a9" transform="translate(500 111) rotate(90)" d="M0 0L-10 -6V6Z"/>
+<rect x="347" y="113" width="306" height="201" rx="10" fill="#e8f1fc"/>
+<rect x="347" y="113" width="306" height="49" rx="10" fill="#28578b"/>
+<text x="500" y="146" font-size="23" fill="white" font-weight="700" text-anchor="middle">横向评价视角</text>
+<text x="500" y="199" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">一致性 · 重复执行</text>
+<text x="500" y="241" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">鲁棒性 · 扰动与恢复</text>
+<text x="500" y="283" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">泛化性 · 新业务和新版本</text>
+<path stroke="#8196a9" stroke-width="2.5" d="M820 89L820 111"/>
+<path fill="#8196a9" transform="translate(820 111) rotate(90)" d="M0 0L-10 -6V6Z"/>
+<rect x="667" y="113" width="306" height="201" rx="10" fill="#fff0dc"/>
+<rect x="667" y="113" width="306" height="49" rx="10" fill="#844719"/>
+<text x="820" y="146" font-size="23" fill="white" font-weight="700" text-anchor="middle">准入条件</text>
+<text x="820" y="199" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">安全 · 数据和环境边界</text>
+<text x="820" y="241" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">可控 · 授权与停止条件</text>
+<text x="820" y="283" font-size="20" fill="#153450" font-weight="500" text-anchor="middle">自主 · 允许的人工协助</text>
+<text x="500" y="352" font-size="18" fill="#405a70" font-weight="500" text-anchor="middle">核心视角可以交叉。安全与授权约束单独判定，不能通过其他得分抵消。</text>
+</svg>
