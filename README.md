@@ -36,6 +36,7 @@ flowchart TD
 | [02　充分性、有效性与指标推导](docs/02-coverage-and-metrics.md) | 两类分母如何分解损失，怎样避免重复计分？ |
 | [03　模型效果、成本与选型](docs/03-models-and-cost.md) | 如何做全流程、分阶段、动态路由与混合模型实验？ |
 | [04　任务、数据和分析计划](docs/04-study-design.md) | 评测材料怎么选、如何盲测、怎样复核评分？ |
+| [专题　Agent 自动化评测系统的功能与架构](docs/agentqa-evaluation-platform.md) | 如何编排实验、隔离环境、独立判分并持续回归？ |
 | [附录　早期提案与撤回项](docs/appendix-proposal.md) | 数据字典、试点规模与排期的历史假设是什么？ |
 | [论文与工业实践导读](docs/references.md) | 哪些结论可以借鉴，哪些需要重新验证？ |
 
